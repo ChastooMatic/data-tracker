@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <entry>
+    <id>http://arxiv.org/abs/2401.01234v2</id>
+    <updated>2024-01-03T10:00:00Z</updated>
+    <published>2024-01-02T09:00:00Z</published>
+    <title>A Very
+      Long Title About Transformers</title>
+    <summary>  We study   attention
+      mechanisms in depth.  </summary>
+    <author><name>Ada Lovelace</name></author>
+    <author><name>Alan Turing</name></author>
+    <arxiv:primary_category term="cs.LG"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.05555v1</id>
+    <updated>2024-01-04T10:00:00Z</updated>
+    <published>2024-01-04T10:00:00Z</published>
+    <title>Graph Networks for Chemistry</title>
+    <summary>Message passing on molecules.</summary>
+    <author><name>Grace Hopper</name></author>
+    <arxiv:primary_category term="cs.LG"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/api/errors#bad_query</id>
+    <title>Error</title>
+    <summary>incorrect id format</summary>
+  </entry>
+</feed>

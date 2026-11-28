@@ -1,0 +1,12 @@
+{
+  "user_agent": "data-tracker/1.0 (https://github.com/YOUR_USERNAME/data-tracker)",
+  "request_delay_seconds": 3,
+  "max_results_per_query": 50,
+  "max_stored_items": 5000,
+  "queries": [
+    {"name": "Machine Learning", "search_query": "cat:cs.LG"},
+    {"name": "Computation and Language", "search_query": "cat:cs.CL"},
+    {"name": "Computer Vision", "search_query": "cat:cs.CV"}
+  ],
+  "keywords": []
+}
