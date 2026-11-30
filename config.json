@@ -1,5 +1,5 @@
 {
-  "user_agent": "data-tracker/1.0 (https://github.com/YOUR_USERNAME/data-tracker)",
+  "user_agent": "data-tracker/1.0 (https://github.com/ChastooMatic/data-tracker)",
   "request_delay_seconds": 3,
   "max_results_per_query": 50,
   "max_stored_items": 5000,
